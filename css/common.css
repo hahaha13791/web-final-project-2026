@@ -32,3 +32,9 @@ body {
     background-color: var(--bg);
     color: var(--text);
 }
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
