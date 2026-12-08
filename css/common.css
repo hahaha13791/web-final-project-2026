@@ -27,3 +27,8 @@ body.dark-mode {
     --brick: #D9A92E;
     --emerald: #3FBF8C;
 }
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+}
