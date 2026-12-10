@@ -92,3 +92,20 @@ header {
 .logo .logo-dark { display: none; }
 body.dark-mode .logo .logo-light { display: none; }
 body.dark-mode .logo .logo-dark { display: block; }
+
+nav ul { display: flex; align-items: center; }
+nav li { margin-left: 32px; }
+nav a { font-weight: 500; transition: color 0.2s; }
+nav a:hover { color: var(--point); }
+nav .nav-cta { padding: 8px 20px; border-radius: 20px; background-color: var(--point); color: #FFFFFF; }
+nav .nav-cta:hover { color: #FFFFFF; }
+
+.header-btns button {
+    padding: 8px 14px;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    font-size: 0.9rem;
+    transition: background-color 0.2s;
+}
+.header-btns button:hover { background-color: var(--bg); }
+.menu-toggle { display: none; margin-left: 8px; }
