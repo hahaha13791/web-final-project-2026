@@ -3,6 +3,8 @@
 ul, ol { list-style: none; }
 a { color: inherit; text-decoration: none; }
 img { display: block; max-width: 100%; }
+button { font-family: inherit; font-size: inherit; color: inherit; background-color: transparent; border: none; cursor: pointer; }
+input, select, textarea { font-family: inherit; font-size: inherit; color: inherit; }
 
 /* 기본 시멘틱 컬러 */
 :root {
