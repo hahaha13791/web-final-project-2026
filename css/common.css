@@ -119,3 +119,10 @@ address { font-style: normal; color: var(--text-sub); font-size: 0.9rem; }
 .sns li { margin-left: 20px; }
 .sns a:hover { color: var(--point); }
 .credit { width: 100%; margin-top: 24px; color: var(--text-sub); font-size: 0.8rem; }
+
+/* ========== 반응형: 태블릿 ========== */
+@media (max-width: 1023px) {
+    nav li { margin-left: 20px; }
+    section { padding: 80px 0; }
+    section h2 { font-size: 2.2rem; }
+}
