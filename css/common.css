@@ -73,8 +73,18 @@ section h2 { font-size: 2.5rem; margin-bottom: 16px; }
 .btn:hover { transform: translateY(-2px); }
 .btn-light { background-color: #FFFFFF; color: #2B2A28; }
 
+/* ========== 헤더 ========== */
 header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    height: 64px;
+    padding: 0 24px;
+    background-color: var(--surface);
+    border-bottom: 1px solid var(--line);
 }
+.logo { display: flex; align-items: center; font-family: 'Do Hyeon', sans-serif; font-size: 1.5rem; }
+.logo img { width: 40px; margin-right: 8px; border-radius: 8px; }
