@@ -88,3 +88,7 @@ header {
 }
 .logo { display: flex; align-items: center; font-family: 'Do Hyeon', sans-serif; font-size: 1.5rem; }
 .logo img { width: 40px; margin-right: 8px; border-radius: 8px; }
+/* 모드별 로고: 라이트는 선화, 다크는 채움 */
+.logo .logo-dark { display: none; }
+body.dark-mode .logo .logo-light { display: none; }
+body.dark-mode .logo .logo-dark { display: block; }
