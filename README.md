@@ -141,10 +141,30 @@
 │   ├── main.js        # Swiper, 상품 모달
 │   └── contact.js     # Flatpickr, 폼 검증, 성공 모달
 ├── images/
+│   ├── logo.svg       # 라이트모드 로고 (선화)
+│   ├── logo_fill.svg  # 다크모드 로고 (채움)
+│   ├── hero.jpg       # Hero 배경 · 라이트 (1920×1080)
+│   ├── hero-dark.jpg  # Hero 배경 · 다크 (1920×1080)
+│   ├── about.jpg      # About 이미지 (800×1000, 로봇 가슴이 심장 박동 위치)
+│   └── robot-1~6.jpg  # 신작 카드·상품 모달 (800×800)
 ├── docs/              # 와이어프레임 이미지
 └── README.md
 ```
 
 ### 참고 · 이미지 출처
-- 상품·배경 이미지는 [Unsplash](https://unsplash.com) 무료 라이선스 이미지 사용 (작가명은 푸터와 이 섹션에 기재 예정)
-- 실존 브랜드 로고·포장·캐릭터가 보이는 이미지는 사용하지 않음
+- 상품·배경 이미지는 무료 라이선스 이미지([Unsplash](https://unsplash.com/license), [Burst](https://www.shopify.com/stock-photos/licenses))를 사용하고, 사이트에 맞게 직접 자르고 크기를 줄였다.
+- 실존 브랜드 로고·포장·캐릭터가 보이는 이미지는 사용하지 않음 (가슴에 실제 상표가 찍힌 후보 사진은 제외함)
+
+| 파일 | 사용 위치 | 사진 | 작가 · 출처 |
+|---|---|---|---|
+| `hero.jpg` | Hero (라이트) | [흰 배경에 선 틴 로봇 다섯 대](https://unsplash.com/photos/Ejcuhcdfwrs) | Eric Krull · Unsplash |
+| `hero-dark.jpg` | Hero (다크) | [따뜻한 조명 속 초록 틴 로봇](https://unsplash.com/photos/2umO15jsZKM) | Phillip Glickman · Unsplash |
+| `about.jpg` | About | [나무 테이블 위 회색 틴 로봇](https://unsplash.com/photos/8UeKnkYlfXs) | Theo · Unsplash |
+| `robot-1.jpg` | 신작 카드 1 | [하늘색 틴 로봇](https://unsplash.com/photos/R4WCbazrD1g) | Emilipothèse · Unsplash |
+| `robot-2.jpg` | 신작 카드 2 | [가슴에 시계가 달린 빨간 로봇](https://unsplash.com/photos/uL8rx9SeZQ0) | Martin Franco · Unsplash |
+| `robot-3.jpg` | 신작 카드 3 | [분홍 배경의 빨간 로봇](https://unsplash.com/photos/unt3066GV-E) | aldi sigun · Unsplash |
+| `robot-4.jpg` | 신작 카드 4 | [주황 조명 속 청록색 틴 로봇](https://unsplash.com/photos/ecwv2mk-cqA) | Nick Fewings · Unsplash |
+| `robot-5.jpg` | 신작 카드 5 | [나무 테이블 위 틴 로봇 두 대](https://unsplash.com/photos/kqv37CRVnVc) | Theo · Unsplash |
+| `robot-6.jpg` | 신작 카드 6 | [파란 배경의 빈티지 로봇](https://burst.shopify.com/photos/vintage-robot-full-body-blue-background) | Matthew Henry · Burst |
+
+- 아이콘: [Font Awesome Free](https://fontawesome.com) (CC BY 4.0)
