@@ -11,11 +11,14 @@ input, select, textarea { font-family: inherit; font-size: inherit; color: inher
     --bg: #F4EBDD;
     --surface: #FFFFFF;
     --text: #2B2A28;
+    --text-sub: #6B655C;
+    --line: #E3D8C6;
     --primary: #5B8FA8;
     --accent: #C8453A;
     --brass: #B08D57;
     --brick: #E2B93B;
     --emerald: #2F8F6A;
+    --point: #C8453A;
 }
 
 /* 다크모드 시멘틱 컬러 */
@@ -23,17 +26,26 @@ body.dark-mode {
     --bg: #1C1F24;
     --surface: #262A31;
     --text: #EDE6DA;
+    --text-sub: #B5AEA3;
+    --line: #3A3F47;
     --primary: #7FB2C9;
     --accent: #E06454;
     --brass: #C9A66B;
     --brick: #D9A92E;
     --emerald: #3FBF8C;
+    --point: #3FBF8C;
 }
 
 body {
     background-color: var(--bg);
     color: var(--text);
+    font-family: 'Noto Sans KR', sans-serif;
+    line-height: 1.7;
+    word-break: keep-all;
+    transition: background-color 0.3s, color 0.3s;
 }
+
+h1, h2, h3 { font-family: 'Do Hyeon', sans-serif; font-weight: 400; line-height: 1.3; }
 
 header {
     display: flex;
