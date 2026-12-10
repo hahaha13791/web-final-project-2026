@@ -17,18 +17,29 @@
     <script src="js/main.js" defer></script>
 </head>
 <body>
-    <header>
-        <a href="index.html"><img src="images/logo.png" alt="녹슨별 공방"></a>
+        <header>
+        <a href="index.html" class="logo">
+            <img src="images/logo.svg" alt="녹슨별 공방 로고" class="logo-light">
+            <img src="images/logo_fill.svg" alt="녹슨별 공방 로고" class="logo-dark">
+            <span>녹슨별 공방</span>
+        </a>
         <nav>
             <ul>
                 <li><a href="index.html#about">About</a></li>
                 <li><a href="index.html#collection">Collection</a></li>
                 <li><a href="index.html#process">Process</a></li>
                 <li><a href="index.html#faq">FAQ</a></li>
-                <li><a href="contact.html">문의하기</a></li>
+                <li><a href="contact.html" class="nav-cta">문의하기</a></li>
             </ul>
         </nav>
-        <button>다크모드</button>
+        <div class="header-btns">
+            <button type="button" class="theme-toggle">
+                <i class="fa-solid fa-moon"></i> <span class="theme-text">다크모드</span>
+            </button>
+            <button type="button" class="menu-toggle">
+                <i class="fa-solid fa-bars"></i> <span>메뉴</span>
+            </button>
+        </div>
     </header>
     <footer>
         <p>녹슨별 공방</p>
