@@ -15,3 +15,19 @@ function toggleDarkMode() {
 }
 
 themeBtn.addEventListener('click', toggleDarkMode);
+
+// ========== 모바일 햄버거 메뉴 ==========
+const menuBtn = document.querySelector('.menu-toggle');
+const nav = document.querySelector('nav');
+const navLinks = document.querySelectorAll('nav a');
+
+menuBtn.addEventListener('click', function () {
+    nav.classList.toggle('open');
+});
+
+// 메뉴 링크를 누르면 메뉴 닫기
+navLinks.forEach(function (link) {
+    link.addEventListener('click', function () {
+        nav.classList.remove('open');
+    });
+});
