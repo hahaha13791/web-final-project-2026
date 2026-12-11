@@ -121,6 +121,39 @@ address { font-style: normal; color: var(--text-sub); font-size: 0.9rem; }
 .sns a:hover { color: var(--point); }
 .credit { width: 100%; margin-top: 24px; color: var(--text-sub); font-size: 0.8rem; }
 
+/* ========== 모달 (두 페이지 공통) ========== */
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+.modal.open { display: flex; }
+.modal-box {
+    position: relative;
+    width: 90%;
+    max-width: 480px;
+    padding: 40px 32px 32px;
+    background-color: var(--surface);
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+    animation: modal-in 0.25s ease-out;
+}
+.modal-close {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    font-size: 1.8rem;
+    line-height: 1;
+}
+@keyframes modal-in {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
 /* ========== 반응형: 태블릿 ========== */
 @media (max-width: 1023px) {
     nav li { margin-left: 20px; }
