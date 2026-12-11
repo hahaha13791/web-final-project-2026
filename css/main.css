@@ -159,4 +159,28 @@ body.dark-mode .hero {
 
     /* 화살표는 숨기고 스와이프로 */
     .swiper-button-prev, .swiper-button-next { display: none; }
+
+    /* Process: 가로 → 세로, 벽돌길도 세로로 */
+    .steps { flex-direction: column; }
+    .steps::before {
+        top: 0;
+        bottom: 0;
+        left: 38px;
+        right: auto;
+        width: 12px;
+        height: auto;
+        border-top: none;
+        border-bottom: none;
+        border-left: 3px dashed var(--brass);
+        border-right: 3px dashed var(--brass);
+    }
+    .step {
+        flex-direction: row;
+        align-items: flex-start;
+        width: 100%;
+        padding: 0;
+        margin-bottom: 32px;
+        text-align: left;
+    }
+    .step-icon { flex-shrink: 0; margin-bottom: 0; margin-right: 20px; }
 }
