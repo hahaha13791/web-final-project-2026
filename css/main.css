@@ -8,6 +8,10 @@
     background-size: cover;
     background-position: center;
 }
+/* 다크모드: 밤의 작업실 이미지로 교체 */
+body.dark-mode .hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/hero-dark.jpg");
+}
 .hero-eyebrow { color: var(--brick); font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; }
 .hero h1 { font-size: 3.5rem; margin: 12px 0 20px; }
 .hero-desc { font-size: 1.15rem; margin-bottom: 36px; }
