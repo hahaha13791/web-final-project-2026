@@ -78,3 +78,33 @@ body.dark-mode .hero {
 /* ========== 주문 배너 ========== */
 .order-banner { padding: 72px 24px; background-color: var(--primary); color: #FFFFFF; text-align: center; }
 .order-banner p { margin-bottom: 28px; }
+
+/* ========== 4. Process · 노란 벽돌길 ========== */
+.steps { position: relative; display: flex; }
+.step {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 25%;
+    padding: 0 12px;
+    text-align: center;
+}
+.step-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 88px;
+    height: 88px;
+    margin-bottom: 16px;
+    border: 4px solid var(--brick);
+    border-radius: 50%;
+    background-color: var(--surface);
+    color: var(--primary);
+    font-size: 1.8rem;
+}
+.step-icon-heart { color: var(--point); }
+.step-num { color: var(--brass); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.1em; }
+.step h3 { font-size: 1.5rem; margin: 4px 0 8px; }
+.step-text p { color: var(--text-sub); font-size: 0.95rem; }
+.step-text .step-num { color: var(--brass); }
