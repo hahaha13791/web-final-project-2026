@@ -108,6 +108,7 @@ nav .nav-cta:hover { color: #FFFFFF; }
     transition: background-color 0.2s;
 }
 .header-btns button:hover { background-color: var(--bg); }
+.theme-toggle { min-width: 112px; }
 .menu-toggle { display: none; margin-left: 8px; }
 
 /* ========== 푸터 ========== */
