@@ -74,3 +74,7 @@ body.dark-mode .hero {
     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
 }
 .swiper-button-prev::after, .swiper-button-next::after { font-size: 1.1rem; font-weight: 700; }
+
+/* ========== 주문 배너 ========== */
+.order-banner { padding: 72px 24px; background-color: var(--primary); color: #FFFFFF; text-align: center; }
+.order-banner p { margin-bottom: 28px; }
