@@ -146,3 +146,17 @@ body.dark-mode .hero {
     .hero h1 { font-size: 2.8rem; }
     .about-img { margin-right: 40px; }
 }
+
+/* ========== 반응형: 모바일 ========== */
+@media (max-width: 767px) {
+    .hero { padding: 120px 24px; }
+    .hero h1 { font-size: 1.8rem; }
+    .hero-desc { font-size: 1rem; }
+
+    /* About: 2단 → 1단 */
+    .about-inner { flex-direction: column; }
+    .about-img { margin-right: 0; margin-bottom: 32px; }
+
+    /* 화살표는 숨기고 스와이프로 */
+    .swiper-button-prev, .swiper-button-next { display: none; }
+}
