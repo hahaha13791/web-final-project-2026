@@ -120,3 +120,23 @@ body.dark-mode .hero {
 .step h3 { font-size: 1.5rem; margin: 4px 0 8px; }
 .step-text p { color: var(--text-sub); font-size: 0.95rem; }
 .step-text .step-num { color: var(--brass); }
+
+/* ========== 5. FAQ · 아코디언 ========== */
+.faq { background-color: var(--surface); }
+.faq-inner { max-width: 800px; }
+.accordion-item { border-bottom: 1px solid var(--line); }
+.accordion-btn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 20px 0;
+    text-align: left;
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+.accordion-btn i { color: var(--brass); transition: transform 0.3s; }
+.accordion-panel { display: none; padding-bottom: 20px; color: var(--text-sub); }
+/* .open이 붙은 항목만 답변 보이기, 화살표 뒤집기 */
+.accordion-item.open .accordion-panel { display: block; }
+.accordion-item.open .accordion-btn i { transform: rotate(180deg); }
