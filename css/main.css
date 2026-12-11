@@ -60,3 +60,17 @@ body.dark-mode .hero {
 .product-price { display: block; padding: 0 20px 20px; color: var(--point); font-weight: 700; }
 /* 상세 정보는 카드에서 숨기고, 클릭하면 모달로 옮겨 보여 줌 */
 .product-desc, .product-size, .product-heart { display: none; }
+
+/* Swiper 색을 브랜드 컬러로 */
+.product-swiper {
+    --swiper-theme-color: var(--point);
+    --swiper-pagination-bullet-inactive-color: var(--text);
+}
+.swiper-button-prev, .swiper-button-next {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: var(--surface);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+.swiper-button-prev::after, .swiper-button-next::after { font-size: 1.1rem; font-weight: 700; }
