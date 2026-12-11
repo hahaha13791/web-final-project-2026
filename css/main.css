@@ -1,0 +1,13 @@
+/* ========== 1. Hero ========== */
+.hero {
+    min-height: 90vh;
+    padding: 160px 24px;
+    text-align: center;
+    color: #FFFFFF;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.hero-eyebrow { color: var(--brick); font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; }
+.hero h1 { font-size: 3.5rem; margin: 12px 0 20px; }
+.hero-desc { font-size: 1.15rem; margin-bottom: 36px; }
