@@ -81,6 +81,18 @@ body.dark-mode .hero {
 
 /* ========== 4. Process · 노란 벽돌길 ========== */
 .steps { position: relative; display: flex; }
+/* 단계를 잇는 노란 벽돌길 */
+.steps::before {
+    content: "";
+    position: absolute;
+    top: 38px;
+    left: 12%;
+    right: 12%;
+    height: 12px;
+    background-color: var(--brick);
+    border-top: 3px dashed var(--brass);
+    border-bottom: 3px dashed var(--brass);
+}
 .step {
     position: relative;
     display: flex;
