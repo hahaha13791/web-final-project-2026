@@ -75,6 +75,18 @@ body.dark-mode .hero {
 }
 .swiper-button-prev::after, .swiper-button-next::after { font-size: 1.1rem; font-weight: 700; }
 
+/* 상품 상세 모달 */
+.modal-name { font-size: 2rem; }
+.modal-price { color: var(--point); font-weight: 700; font-size: 1.2rem; margin-bottom: 16px; }
+.modal-desc { color: var(--text-sub); margin-bottom: 24px; }
+.spec {
+    padding: 16px 0;
+    margin-bottom: 24px;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+.spec strong { margin-right: 12px; color: var(--brass); }
+
 /* ========== 주문 배너 ========== */
 .order-banner { padding: 72px 24px; background-color: var(--primary); color: #FFFFFF; text-align: center; }
 .order-banner p { margin-bottom: 28px; }
