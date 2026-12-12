@@ -68,3 +68,14 @@
     30% { transform: scale(1); }
     100% { transform: scale(1); }
 }
+
+/* ========== Flatpickr 다크모드 ========== */
+body.dark-mode .flatpickr-calendar { background-color: var(--surface); }
+body.dark-mode .flatpickr-month,
+body.dark-mode .flatpickr-monthDropdown-months,
+body.dark-mode span.flatpickr-weekday,
+body.dark-mode .flatpickr-day { color: var(--text); fill: var(--text); background-color: transparent; }
+body.dark-mode .flatpickr-prev-month svg,
+body.dark-mode .flatpickr-next-month svg { fill: var(--text); }
+body.dark-mode .flatpickr-day.flatpickr-disabled { color: var(--text-sub); opacity: 0.4; }
+.flatpickr-day.selected { background-color: var(--point); border-color: var(--point); color: #FFFFFF; }
