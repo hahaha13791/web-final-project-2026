@@ -77,4 +77,20 @@ submitBtn.addEventListener('click', function () {
     } else {
         hideError(phoneGroup);
     }
+
+    // 의뢰 유형
+    if (typeSelect.value === '') {
+        showError(typeGroup, '의뢰 유형을 선택해 주세요.');
+        isValid = false;
+    } else {
+        hideError(typeGroup);
+    }
+
+    // 희망 수령일 (21일 이후 제한은 Flatpickr가 담당)
+    if (dateInput.value === '') {
+        showError(dateGroup, '희망 수령일을 선택해 주세요.');
+        isValid = false;
+    } else {
+        hideError(dateGroup);
+    }
 });
