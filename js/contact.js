@@ -29,3 +29,14 @@ const namePattern = /^.{2,}$/;                       // 2자 이상
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;   // 아이디@도메인.주소
 const phonePattern = /^010-\d{4}-\d{4}$/;            // 010-0000-0000
 const messagePattern = /^[\s\S]{20,}$/;              // 줄바꿈 포함 20자 이상
+
+// 에러 보이기: 칸에 .error를 붙이고 메시지 글자 바꾸기
+function showError(group, message) {
+    group.classList.add('error');
+    group.querySelector('.error-msg').textContent = message;
+}
+
+// 에러 숨기기: .error 떼기
+function hideError(group) {
+    group.classList.remove('error');
+}
