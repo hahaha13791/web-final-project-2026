@@ -42,3 +42,12 @@
 #agree-group .agree-label { display: inline; font-weight: 400; }
 
 .help-msg { margin-top: 6px; color: var(--text-sub); font-size: 0.85rem; }
+
+/* 에러 상태: .error가 붙은 칸만 빨간 테두리 + 메시지 보이기 (9주차 방식) */
+.error-msg { display: none; margin-top: 6px; color: var(--accent); font-size: 0.85rem; }
+.form-group.error .error-msg { display: block; }
+.form-group.error input,
+.form-group.error select,
+.form-group.error textarea { border-color: var(--accent); }
+
+.btn-submit { width: 100%; padding: 16px; font-size: 1.1rem; }
