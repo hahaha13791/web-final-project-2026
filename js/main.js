@@ -33,3 +33,23 @@ cards.forEach(function (card) {
         productModal.classList.add('open');
     });
 });
+
+// ========== FAQ 아코디언 (하나만 열기) ==========
+const faqItems = document.querySelectorAll('.accordion-item');
+
+faqItems.forEach(function (item) {
+    const btn = item.querySelector('.accordion-btn');
+
+    btn.addEventListener('click', function () {
+        if (item.classList.contains('open')) {
+            // 열려 있던 항목을 다시 누르면 닫기
+            item.classList.remove('open');
+        } else {
+            // 다른 항목은 모두 닫고, 누른 항목만 열기
+            faqItems.forEach(function (other) {
+                other.classList.remove('open');
+            });
+            item.classList.add('open');
+        }
+    });
+});
