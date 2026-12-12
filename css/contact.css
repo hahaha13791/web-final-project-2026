@@ -79,3 +79,14 @@ body.dark-mode .flatpickr-prev-month svg,
 body.dark-mode .flatpickr-next-month svg { fill: var(--text); }
 body.dark-mode .flatpickr-day.flatpickr-disabled { color: var(--text-sub); opacity: 0.4; }
 .flatpickr-day.selected { background-color: var(--point); border-color: var(--point); color: #FFFFFF; }
+
+/* ========== 반응형: 모바일 ========== */
+@media (max-width: 767px) {
+    .contact-intro { padding: 48px 24px 24px; }
+    .contact-intro h1 { font-size: 2rem; }
+    .contact-form { padding: 28px 20px; }
+
+    /* 두 칸 → 한 칸 */
+    .form-row { display: block; }
+    .form-group.form-left { margin-right: 0; }
+}
