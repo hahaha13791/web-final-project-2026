@@ -11,3 +11,25 @@ const swiper = new Swiper('.product-swiper', {
         1024: { slidesPerView: 3, spaceBetween: 24 },
     },
 });
+
+// ========== 상품 상세 모달 ==========
+const productModal = document.querySelector('#product-modal');
+const modalName = document.querySelector('.modal-name');
+const modalPrice = document.querySelector('.modal-price');
+const modalDesc = document.querySelector('.modal-desc');
+const modalSize = document.querySelector('.modal-size');
+const modalHeart = document.querySelector('.modal-heart');
+const cards = document.querySelectorAll('.product-card');
+
+cards.forEach(function (card) {
+    card.addEventListener('click', function () {
+        // 누른 카드 안의 글자를 모달로 옮기기
+        modalName.textContent = card.querySelector('.product-name').textContent;
+        modalPrice.textContent = card.querySelector('.product-price').textContent;
+        modalDesc.textContent = card.querySelector('.product-desc').textContent;
+        modalSize.textContent = card.querySelector('.product-size').textContent;
+        modalHeart.textContent = card.querySelector('.product-heart').textContent;
+
+        productModal.classList.add('open');
+    });
+});
