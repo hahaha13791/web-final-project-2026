@@ -42,6 +42,9 @@ function hideError(group) {
 }
 
 const submitBtn = document.querySelector('.btn-submit');
+const successModal = document.querySelector('#success-modal');
+const successName = document.querySelector('.success-name');
+const confirmBtn = document.querySelector('.modal-confirm');
 
 submitBtn.addEventListener('click', function () {
     let isValid = true;
@@ -112,4 +115,13 @@ submitBtn.addEventListener('click', function () {
     } else {
         hideError(agreeGroup);
     }
+
+    // 모두 통과하면 성공 모달 열기 (실제 전송 없음)
+    if (isValid === true) {
+        successName.textContent = nameInput.value;
+        successModal.classList.add('open');
+    }
 });
+
+// 성공 모달의 확인 버튼 (closeModal은 common.js에 있음)
+confirmBtn.addEventListener('click', closeModal);
