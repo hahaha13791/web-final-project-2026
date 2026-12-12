@@ -40,3 +40,41 @@ function showError(group, message) {
 function hideError(group) {
     group.classList.remove('error');
 }
+
+const submitBtn = document.querySelector('.btn-submit');
+
+submitBtn.addEventListener('click', function () {
+    let isValid = true;
+
+    // 이름
+    if (nameInput.value === '') {
+        showError(nameGroup, '이름을 입력해 주세요.');
+        isValid = false;
+    } else if (namePattern.test(nameInput.value) === false) {
+        showError(nameGroup, '이름은 2자 이상 입력해 주세요.');
+        isValid = false;
+    } else {
+        hideError(nameGroup);
+    }
+
+    // 이메일
+    if (emailInput.value === '') {
+        showError(emailGroup, '이메일을 입력해 주세요.');
+        isValid = false;
+    } else if (emailPattern.test(emailInput.value) === false) {
+        showError(emailGroup, '이메일 형식이 올바르지 않습니다. 예) rusty@star.com');
+        isValid = false;
+    } else {
+        hideError(emailGroup);
+    }
+
+    // 연락처 (선택: 입력했을 때만 형식 검사)
+    if (phoneInput.value === '') {
+        hideError(phoneGroup);
+    } else if (phonePattern.test(phoneInput.value) === false) {
+        showError(phoneGroup, '010-0000-0000 형식으로 입력해 주세요.');
+        isValid = false;
+    } else {
+        hideError(phoneGroup);
+    }
+});
