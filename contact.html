@@ -84,6 +84,18 @@
                         <p class="error-msg">의뢰 유형을 선택해 주세요.</p>
                     </div>
                 </div>
+                <div class="form-group" id="date-group">
+                    <label for="date">희망 수령일 <span class="required">*</span></label>
+                    <input type="text" id="date" name="date" placeholder="날짜를 선택해 주세요">
+                    <p class="help-msg">제작 기간 때문에 오늘부터 21일 이후 날짜만 고를 수 있습니다.</p>
+                    <p class="error-msg">희망 수령일을 선택해 주세요.</p>
+                </div>
+
+                <div class="form-group" id="message-group">
+                    <label for="message">요청 사항 <span class="required">*</span></label>
+                    <textarea id="message" name="message" rows="6" placeholder="원하는 모습, 크기, 색, 선물 여부 등을 자유롭게 적어 주세요. (20자 이상)"></textarea>
+                    <p class="error-msg">요청 사항을 입력해 주세요.</p>
+                </div>
 
                 <button type="button" class="btn btn-submit">의뢰서 보내기</button>
             </form>
