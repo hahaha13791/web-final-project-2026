@@ -93,4 +93,23 @@ submitBtn.addEventListener('click', function () {
     } else {
         hideError(dateGroup);
     }
+
+    // 요청 사항
+    if (messageInput.value === '') {
+        showError(messageGroup, '요청 사항을 입력해 주세요.');
+        isValid = false;
+    } else if (messagePattern.test(messageInput.value) === false) {
+        showError(messageGroup, '요청 사항은 20자 이상 입력해 주세요.');
+        isValid = false;
+    } else {
+        hideError(messageGroup);
+    }
+
+    // 개인정보 동의
+    if (agreeInput.checked === false) {
+        showError(agreeGroup, '개인정보 수집에 동의해 주세요.');
+        isValid = false;
+    } else {
+        hideError(agreeGroup);
+    }
 });
