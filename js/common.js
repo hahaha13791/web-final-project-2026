@@ -31,3 +31,17 @@ navLinks.forEach(function (link) {
         nav.classList.remove('open');
     });
 });
+
+// ========== 모달 닫기 (두 페이지 공통) ==========
+const modals = document.querySelectorAll('.modal');
+const closeBtns = document.querySelectorAll('.modal-close');
+
+function closeModal() {
+    modals.forEach(function (modal) {
+        modal.classList.remove('open');
+    });
+}
+
+closeBtns.forEach(function (btn) {
+    btn.addEventListener('click', closeModal);
+});
