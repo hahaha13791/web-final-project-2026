@@ -6,3 +6,20 @@ flatpickr('#date', {
     minDate: new Date().fp_incr(21),
     disableMobile: true,
 });
+
+// ========== 폼 검증 ==========
+const nameInput = document.querySelector('#name');
+const emailInput = document.querySelector('#email');
+const phoneInput = document.querySelector('#phone');
+const typeSelect = document.querySelector('#type');
+const dateInput = document.querySelector('#date');
+const messageInput = document.querySelector('#message');
+const agreeInput = document.querySelector('#agree');
+
+const nameGroup = document.querySelector('#name-group');
+const emailGroup = document.querySelector('#email-group');
+const phoneGroup = document.querySelector('#phone-group');
+const typeGroup = document.querySelector('#type-group');
+const dateGroup = document.querySelector('#date-group');
+const messageGroup = document.querySelector('#message-group');
+const agreeGroup = document.querySelector('#agree-group');
