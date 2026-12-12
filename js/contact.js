@@ -23,3 +23,9 @@ const typeGroup = document.querySelector('#type-group');
 const dateGroup = document.querySelector('#date-group');
 const messageGroup = document.querySelector('#message-group');
 const agreeGroup = document.querySelector('#agree-group');
+
+// 형식 검사용 정규식
+const namePattern = /^.{2,}$/;                       // 2자 이상
+const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;   // 아이디@도메인.주소
+const phonePattern = /^010-\d{4}-\d{4}$/;            // 010-0000-0000
+const messagePattern = /^[\s\S]{20,}$/;              // 줄바꿈 포함 20자 이상
