@@ -67,6 +67,23 @@
                         <p class="error-msg">이메일을 입력해 주세요.</p>
                     </div>
                 </div>
+                <div class="form-row">
+                    <div class="form-group form-left" id="phone-group">
+                        <label for="phone">연락처 <span class="optional">(선택)</span></label>
+                        <input type="tel" id="phone" name="phone" placeholder="010-0000-0000">
+                        <p class="error-msg">010-0000-0000 형식으로 입력해 주세요.</p>
+                    </div>
+                    <div class="form-group" id="type-group">
+                        <label for="type">의뢰 유형 <span class="required">*</span></label>
+                        <select id="type" name="type">
+                            <option value="">선택해 주세요</option>
+                            <option value="custom">기존 모델 커스텀</option>
+                            <option value="new">완전 신규 제작</option>
+                            <option value="repair">수리·복원</option>
+                        </select>
+                        <p class="error-msg">의뢰 유형을 선택해 주세요.</p>
+                    </div>
+                </div>
 
                 <button type="button" class="btn btn-submit">의뢰서 보내기</button>
             </form>
