@@ -160,7 +160,7 @@ body.dark-mode .hero {
 }
 
 /* ========== 반응형: 모바일 ========== */
-@media (max-width: 767px) {
+@media (max-width: 767.98px) {
     .hero { padding: 120px 24px; }
     .hero h1 { font-size: 1.8rem; }
     .hero-desc { font-size: 1rem; }
