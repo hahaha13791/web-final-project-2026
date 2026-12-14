@@ -126,6 +126,144 @@
 
 ---
 
+## 5. 코드 설명
+
+### 문항 1. JavaScript: 다크모드 토글 흐름
+
+**① 이벤트 연결** — `js/common.js`에서 헤더의 다크모드 버튼(`.theme-toggle`)을 `themeBtn`, 버튼 안 글자(`.theme-text`)를 `themeText` 변수로 가져옵니다. `themeBtn`에 `click` 이벤트를 걸어 누르면 `toggleDarkMode` 함수가 실행되게 했습니다.
+
+```js
+const themeBtn = document.querySelector('.theme-toggle');
+const themeText = document.querySelector('.theme-text');
+...
+themeBtn.addEventListener('click', toggleDarkMode);
+```
+
+**② 함수 동작 · ③ 클래스 추가·제거** — `toggleDarkMode`는 `classList.toggle('dark-mode')`로 `body`에 `dark-mode` 클래스가 없으면 붙이고 있으면 뗍니다. 이어서 `classList.contains('dark-mode')`로 현재 상태를 확인해 버튼 글자를 다크모드일 때 '라이트모드', 아닐 때 '다크모드'로 바꿉니다.
+
+```js
+function toggleDarkMode() {
+    // body에 dark-mode 클래스가 없으면 붙이고, 있으면 뗀다
+    document.body.classList.toggle('dark-mode');
+
+    // 지금 상태에 맞게 버튼 글자 바꾸기
+    if (document.body.classList.contains('dark-mode')) {
+        themeText.textContent = '라이트모드';
+    } else {
+        themeText.textContent = '다크모드';
+    }
+}
+```
+
+**④ CSS로 색이 바뀌는 원리** — JS는 클래스만 바꾸고 색은 CSS에 있습니다. `css/common.css`의 `:root`에 색을 변수로 정해 두고, `body.dark-mode`에서 같은 변수 이름에 다른 값을 넣었습니다. `body`와 버튼·링크 등이 `var(--bg)`, `var(--text)`, `var(--point)`로 색을 쓰기 때문에, `body`에 클래스가 붙는 순간 변수 값이 바뀌어 색이 자동으로 바뀝니다.
+
+```css
+:root {
+    --bg: #F4EBDD;
+    ...
+    --text: #2B2A28;
+    ...
+    --point: #C8453A;
+}
+
+body.dark-mode {
+    --bg: #1C1F24;
+    ...
+    --text: #EDE6DA;
+    ...
+    --point: #3FBF8C;
+}
+
+body {
+    background-color: var(--bg);
+    ...
+```
+
+변수로 바꿀 수 없는 이미지는 `body.dark-mode` 선택자로 따로 교체했습니다.
+
+```css
+/* css/main.css — Hero 배경을 밤의 작업실 사진으로 */
+body.dark-mode .hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/hero-dark.jpg");
+}
+
+/* css/common.css — 선화 로고 숨기고 채움 로고 보이기 */
+body.dark-mode .logo .logo-light { display: none; }
+body.dark-mode .logo .logo-dark { display: block; }
+```
+
+**흐름 요약**: `.theme-toggle` 클릭 → `toggleDarkMode()` 실행 → `body`에 `dark-mode` 클래스 토글 → `body.dark-mode`의 변수 값 적용 → 화면 색·이미지 변경
+
+### 문항 2. HTML + CSS: 반응형 영역 — Process(노란 벽돌길) 섹션
+
+**HTML 구조** (`index.html`) — `ol.steps` 안에 `li.step` 4개, 각 `li`는 아이콘(`span.step-icon`)과 글(`div.step-text`)로 되어 있습니다.
+
+```html
+<ol class="steps">
+    <li class="step">
+        <span class="step-icon"><i class="fa-solid fa-pen-ruler"></i></span>
+        <div class="step-text">
+            <p class="step-num">STEP 1</p>
+            <h3>설계</h3>
+            <p>종이 위에 몸통과 팔다리를 그리고 전개도를 만듭니다.</p>
+        </div>
+    </li>
+    ... (STEP 2 판금 · STEP 3 도색 · STEP 4 태엽 심장 달기)
+</ol>
+```
+
+**PC (기본)** — `.steps`가 `display: flex`라 `.step` 4개(각 `width: 25%`)가 가로 정렬 됩니다. `.step`은 `flex-direction: column`이라 아이콘 아래에 글이 오고 가운데 정렬됩니다. `.steps::before`가 아이콘 높이(`top: 38px`)에 가로 벽돌길(`height: 12px`, 위아래 점선)을 만들었습니다.
+
+**모바일 — `@media (max-width: 767.98px)`** (`css/main.css`)
+
+| 선택자 | 속성 | PC → 모바일 | 화면 변화 |
+|---|---|---|---|
+| `.steps` | `flex-direction` | (기본 `row`) → `column` | 4단계가 위에서 아래로 쌓임 |
+| `.steps::before` | `top` / `bottom` | `38px` / 없음 → `0` / `0` | 벽돌길이 위에서 아래까지 이어짐 |
+| | `left` / `right` | `12%` / `12%` → `38px` / `auto` | 아이콘 가운데 아래로 이동 |
+| | `width` / `height` | 없음 / `12px` → `12px` / `auto` | 가로 띠 → 세로 띠 |
+| | `border` | `border-top/bottom` 점선 → `border-left/right` 점선 | 세로 벽돌길에 맞게 점선 방향 변경 |
+| `.step` | `flex-direction` | `column` → `row` | 아이콘 왼쪽, 글 오른쪽 |
+| | `align-items` | `center` → `flex-start` | 아이콘과 글을 위쪽에 맞춤 |
+| | `width` | `25%` → `100%` | 한 단계가 한 줄 전체 차지 |
+| | `padding` | `0 12px` → `0` | 좌우 여백 제거 |
+| | `margin-bottom` | 없음 → `32px` | 단계 사이 간격 |
+| | `text-align` | `center` → `left` | 글 왼쪽 정렬 |
+| `.step-icon` | `margin-bottom` / `margin-right` | `16px` / 없음 → `0` / `20px` | 아이콘 아래 간격 대신 오른쪽 간격 |
+
+```css
+@media (max-width: 767.98px) {
+    ...
+    /* Process: 가로 → 세로, 벽돌길도 세로로 */
+    .steps { flex-direction: column; }
+    .steps::before {
+        top: 0;
+        bottom: 0;
+        left: 38px;
+        right: auto;
+        width: 12px;
+        height: auto;
+        border-top: none;
+        border-bottom: none;
+        border-left: 3px dashed var(--brass);
+        border-right: 3px dashed var(--brass);
+    }
+    .step {
+        flex-direction: row;
+        align-items: flex-start;
+        width: 100%;
+        padding: 0;
+        margin-bottom: 32px;
+        text-align: left;
+    }
+    .step-icon { flex-shrink: 0; margin-bottom: 0; margin-right: 20px; }
+}
+```
+
+**이유** — 좁은 화면에서 가로를 4칸으로 하면, 한 칸이 너무 좁아서 글이 여러 줄로 깨지게 됩니다. 따라서 세로로 세워서 위→아래 순서로 읽게 하고, 벽돌길도 같이 세로로 돌려 "길을 따라 내려가는" 느낌을 만들었습니다. 아이콘에 `flex-shrink: 0`을 줘서 글이 길어도 아이콘 원이 찌그러지지 않게 했습니다.
+
+---
+
 ### 참고 · 폴더 구조 (예정)
 
 ```
