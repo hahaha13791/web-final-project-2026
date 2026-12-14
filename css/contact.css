@@ -54,7 +54,7 @@
 
 /* ========== 제출 성공 모달 ========== */
 .success-box { text-align: center; }
-.success-icon {
+.success-box .success-icon {
     margin-bottom: 16px;
     color: var(--point);
     font-size: 2.5rem;
