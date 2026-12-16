@@ -81,7 +81,7 @@ body.dark-mode .flatpickr-day.flatpickr-disabled { color: var(--text-sub); opaci
 .flatpickr-day.selected { background-color: var(--point); border-color: var(--point); color: #FFFFFF; }
 
 /* ========== 반응형: 모바일 ========== */
-@media (max-width: 767px) {
+@media (max-width: 767.98px) {
     .contact-intro { padding: 48px 24px 24px; }
     .contact-intro h1 { font-size: 2rem; }
     .contact-form { padding: 28px 20px; }
