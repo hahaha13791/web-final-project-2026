@@ -264,7 +264,7 @@ body.dark-mode .logo .logo-dark { display: block; }
 
 ---
 
-### 참고 · 폴더 구조 (예정)
+### 참고 · 폴더 구조
 
 ```
 /
