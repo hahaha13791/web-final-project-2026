@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="녹슨별 공방의 메인 페이지">
+    <!-- 폰트 및 아이콘 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- 라이브러리: Swiper -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
+
+    <title>녹슨별 공방 메인페이지</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/main.css">
+    <script src="js/common.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <img src="images/logo.svg" alt="녹슨별 공방 로고" class="logo-light">
+            <img src="images/logo_fill.svg" alt="녹슨별 공방 로고" class="logo-dark">
+            <span>녹슨별 공방</span>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#collection">Collection</a></li>
+                <li><a href="index.html#process">Process</a></li>
+                <li><a href="index.html#faq">FAQ</a></li>
+                <li><a href="contact.html" class="nav-cta">문의하기</a></li>
+            </ul>
+        </nav>
+        <div class="header-btns">
+            <button type="button" class="theme-toggle">
+                <i class="fa-solid fa-moon"></i> <span class="theme-text">다크모드</span>
+            </button>
+            <button type="button" class="menu-toggle">
+                <i class="fa-solid fa-bars"></i> <span>메뉴</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Hero -->
+        <section class="hero">
+            <p class="hero-eyebrow">Rusty Star Workshop</p>
+            <h1>녹슨 양철에 기름 한 방울,<br>가슴엔 태엽 심장</h1>
+            <p class="hero-desc">숲속에서 멈춰 있던 양철 로봇들이 이곳에서 다시 걷습니다.</p>
+            <a href="contact.html" class="btn">주문 제작 의뢰</a>
+        </section>
+
+        <!-- 2. About -->
+        <section class="about" id="about">
+            <div class="container about-inner">
+                <div class="about-img">
+                    <img src="images/about.jpg" alt="나무 테이블 위에 서 있는 은빛 틴 로봇">
+                    <span class="heartbeat"><i class="fa-solid fa-heart"></i></span>
+                </div>
+                <div class="about-text">
+                    <p class="eyebrow">About</p>
+                    <h2>공방 이야기</h2>
+                    <p>숲속에서 녹슬어 멈춰 있던 양철 사내는 기름 한 방울로 다시 걸었고, 끝내 심장을 얻었다고 합니다.</p>
+                    <p>녹슨별 공방은 그 이야기에서 시작했습니다. 얇은 양철판을 자르고 두드려 몸을 만들고, 가슴에는 작은 태엽 심장을 달아 다시 걷게 합니다.</p>
+                    <p class="about-strong">오늘도 작은 녀석 하나가 심장을 얻고 첫 걸음을 뗐습니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. New Arrivals -->
+        <section class="collection" id="collection">
+            <div class="container">
+                <p class="eyebrow">New Arrivals</p>
+                <h2>이번 달 신작</h2>
+
+                <div class="swiper product-swiper">
+                    <ul class="swiper-wrapper">
+                        <li class="swiper-slide">
+                            <button type="button" class="product-card">
+                                <img src="images/robot-1.jpg" alt="가슴에 계기판 두 개를 단 하늘색 틴 로봇">
+                                <span class="product-name">하늘빛 계기공</span>
+                                <span class="product-price">68,000원</span>
+                                <span class="product-desc">가슴에 둥근 계기판 두 개를 달았습니다. 머리 위 은빛 빗살은 손으로 하나하나 세웠습니다.</span>
+                                <span class="product-size">높이 18cm</span>
+                                <span class="product-heart">하트 열쇠 태엽 · 약 40초 보행</span>
+                            </button>
+                        </li>
+                        <li class="swiper-slide">
+                            <button type="button" class="product-card">
+                                <img src="images/robot-2.jpg" alt="가슴에 시계가 달린 빨간 로봇">
+                                <span class="product-name">시계 심장 로봇</span>
+                                <span class="product-price">72,000원</span>
+                                <span class="product-desc">가슴 한가운데 작은 시계를 넣었습니다. 노란 팔을 벌리고 반갑게 걸어옵니다.</span>
+                                <span class="product-size">높이 20cm</span>
+                                <span class="product-heart">시계 태엽 심장 · 약 35초 보행</span>
+                            </button>
+                        </li>
+                        <li class="swiper-slide">
+                            <button type="button" class="product-card">
+                                <img src="images/robot-3.jpg" alt="가슴에 금색 XO 무늬가 있는 빨간 블록 로봇">
+                                <span class="product-name">꼬마 XO</span>
+                                <span class="product-price">49,000원</span>
+                                <span class="product-desc">네모난 블록을 쌓아 만든 막내입니다. 선물용으로 가장 많이 찾는 크기입니다.</span>
+                                <span class="product-size">높이 12cm</span>
+                                <span class="product-heart">하트 열쇠 태엽 · 약 30초 보행</span>
+                            </button>
+                        </li>
+                        <li class="swiper-slide">
+                            <button type="button" class="product-card">
+                                <img src="images/robot-4.jpg" alt="머리 위에 주황 램프를 단 청록색 틴 로봇">
+                                <span class="product-name">램프 순찰대</span>
+                                <span class="product-price">85,000원</span>
+                                <span class="product-desc">머리 위 주황 램프가 밤의 작업실을 비춥니다. 이번 달 한정 3개만 만들었습니다.</span>
+                                <span class="product-size">높이 22cm</span>
+                                <span class="product-heart">이중 태엽 심장 · 약 60초 보행</span>
+                            </button>
+                        </li>
+                        <li class="swiper-slide">
+                            <button type="button" class="product-card">
+                                <img src="images/robot-5.jpg" alt="옆구리에 태엽 열쇠가 달린 은빛 틴 로봇">
+                                <span class="product-name">은빛 태엽 신사</span>
+                                <span class="product-price">64,000원</span>
+                                <span class="product-desc">빨간 눈을 반짝이며 점잖게 걷는 신사입니다. 옆구리의 태엽 열쇠를 감으면 출발합니다.</span>
+                                <span class="product-size">높이 17cm</span>
+                                <span class="product-heart">하트 열쇠 태엽 · 약 45초 보행</span>
+                            </button>
+                        </li>
+                        <li class="swiper-slide">
+                            <button type="button" class="product-card">
+                                <img src="images/robot-6.jpg" alt="가슴에 계기판이 가득한 파란 빈티지 로봇">
+                                <span class="product-name">푸른 기관사</span>
+                                <span class="product-price">59,000원</span>
+                                <span class="product-desc">가슴 가득 계기판과 바늘을 달았습니다. 공방에서 가장 오래 함께한 모델을 다시 만들었습니다.</span>
+                                <span class="product-size">높이 15cm</span>
+                                <span class="product-heart">하트 열쇠 태엽 · 약 40초 보행</span>
+                            </button>
+                        </li>
+                    </ul>
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 주문 배너 -->
+        <section class="order-banner">
+            <h2>나만의 로봇을 주문하세요</h2>
+            <p>원하는 모습을 알려 주시면 세상에 하나뿐인 녀석을 만들어 드립니다.</p>
+            <a href="contact.html" class="btn btn-light">주문 제작 의뢰하기</a>
+        </section>
+
+        <!-- 4. Process -->
+        <section class="process" id="process">
+            <div class="container">
+                <p class="eyebrow">Process</p>
+                <h2>노란 벽돌길</h2>
+                <p class="section-desc">한 녀석이 걷기까지, 네 개의 벽돌을 지납니다.</p>
+                <ol class="steps">
+                    <li class="step">
+                        <span class="step-icon"><i class="fa-solid fa-pen-ruler"></i></span>
+                        <div class="step-text">
+                            <p class="step-num">STEP 1</p>
+                            <h3>설계</h3>
+                            <p>종이 위에 몸통과 팔다리를 그리고 전개도를 만듭니다.</p>
+                        </div>
+                    </li>
+                    <li class="step">
+                        <span class="step-icon"><i class="fa-solid fa-hammer"></i></span>
+                        <div class="step-text">
+                            <p class="step-num">STEP 2</p>
+                            <h3>판금</h3>
+                            <p>양철판을 자르고 두드려 하나하나 접어 맞춥니다.</p>
+                        </div>
+                    </li>
+                    <li class="step">
+                        <span class="step-icon"><i class="fa-solid fa-paintbrush"></i></span>
+                        <div class="step-text">
+                            <p class="step-num">STEP 3</p>
+                            <h3>도색</h3>
+                            <p>손으로 칠하고, 일부러 살짝 녹슨 느낌을 남깁니다.</p>
+                        </div>
+                    </li>
+                    <li class="step">
+                        <span class="step-icon step-icon-heart"><i class="fa-solid fa-heart"></i></span>
+                        <div class="step-text">
+                            <p class="step-num">STEP 4</p>
+                            <h3>태엽 심장 달기</h3>
+                            <p>가슴에 하트 태엽을 달고, 첫 걸음을 지켜봅니다.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- 5. FAQ -->
+        <section class="faq" id="faq">
+            <div class="container faq-inner">
+                <p class="eyebrow">FAQ</p>
+                <h2>자주 묻는 질문</h2>
+                <ul class="accordion">
+                    <li class="accordion-item">
+                        <button type="button" class="accordion-btn">
+                            주문 제작은 얼마나 걸리나요? <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <p class="accordion-panel">설계부터 태엽 심장을 달기까지 보통 3주가 걸립니다. 그래서 희망 수령일은 의뢰일로부터 21일 이후로만 고를 수 있습니다.</p>
+                    </li>
+                    <li class="accordion-item">
+                        <button type="button" class="accordion-btn">
+                            배송은 어떻게 되나요? <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <p class="accordion-panel">완충재로 단단히 감싸 택배로 보내 드립니다. 제주 시내라면 공방에서 직접 받아 가셔도 좋습니다.</p>
+                    </li>
+                    <li class="accordion-item">
+                        <button type="button" class="accordion-btn">
+                            태엽이 풀리지 않게 하려면요? <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <p class="accordion-panel">하트 열쇠는 멈출 때까지 억지로 감지 말고, 살짝 걸리는 느낌이 들면 멈춰 주세요. 습한 곳을 피하면 녹도 천천히 습니다.</p>
+                    </li>
+                    <li class="accordion-item">
+                        <button type="button" class="accordion-btn">
+                            고장 나면 수리해 주시나요? <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <p class="accordion-panel">네. 녹슨별 공방에서 만든 로봇은 언제든 수리해 드립니다. 다른 곳에서 온 오래된 틴 장난감도 문의 페이지의 "수리·복원"으로 의뢰해 주세요.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container footer-inner">
+            <div>
+                <p class="footer-logo">녹슨별 공방</p>
+                <address>
+                    <p>주소 : 제주특별자치도 제주시 OO로 00</p>
+                    <p>영업시간 : 화~토 11:00-19:00</p>
+                </address>
+            </div>
+            <ul class="sns">
+                <li><a href="#"><i class="fa-brands fa-instagram"></i> 인스타그램</a></li>
+                <li><a href="#"><i class="fa-brands fa-youtube"></i> 유튜브</a></li>
+            </ul>
+            <p class="credit">이미지 출처: Unsplash, Burst (작가별 목록은 README 참고)</p>
+        </div>
+    </footer>
+    <!-- 상품 상세 모달 -->
+    <div class="modal" id="product-modal">
+        <div class="modal-box">
+            <button type="button" class="modal-close">×</button>
+            <h3 class="modal-name">상품 이름</h3>
+            <p class="modal-price">가격</p>
+            <p class="modal-desc">설명</p>
+            <ul class="spec">
+                <li><strong>크기</strong> <span class="modal-size">크기</span></li>
+                <li><strong>심장 태엽</strong> <span class="modal-heart">태엽</span></li>
+            </ul>
+            <a href="contact.html" class="btn">이 모델로 커스텀 의뢰</a>
+        </div>
+    </div>
+</body>
+</html>

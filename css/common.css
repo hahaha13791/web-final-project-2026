@@ -1,0 +1,189 @@
+/* 기본 스타일 초기화 */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+ul, ol { list-style: none; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+button { font-family: inherit; font-size: inherit; color: inherit; background-color: transparent; border: none; cursor: pointer; }
+input, select, textarea { font-family: inherit; font-size: inherit; color: inherit; }
+
+/* 기본 시멘틱 컬러 */
+:root {
+    --bg: #F4EBDD;
+    --surface: #FFFFFF;
+    --text: #2B2A28;
+    --text-sub: #6B655C;
+    --line: #E3D8C6;
+    --primary: #5B8FA8;
+    --accent: #C8453A;
+    --brass: #B08D57;
+    --brick: #E2B93B;
+    --emerald: #2F8F6A;
+    --point: #C8453A;
+}
+
+/* 다크모드 시멘틱 컬러 */
+body.dark-mode {
+    --bg: #1C1F24;
+    --surface: #262A31;
+    --text: #EDE6DA;
+    --text-sub: #B5AEA3;
+    --line: #3A3F47;
+    --primary: #7FB2C9;
+    --accent: #E06454;
+    --brass: #C9A66B;
+    --brick: #D9A92E;
+    --emerald: #3FBF8C;
+    --point: #3FBF8C;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Noto Sans KR', sans-serif;
+    line-height: 1.7;
+    word-break: keep-all;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+h1, h2, h3 { font-family: 'Do Hyeon', sans-serif; font-weight: 400; line-height: 1.3; }
+
+/* 공통 레이아웃 */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+section { padding: 100px 0; }
+section h2 { font-size: 2.5rem; margin-bottom: 16px; }
+.eyebrow {
+    color: var(--brass);
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+.section-desc { color: var(--text-sub); margin-bottom: 40px; }
+
+/* 공통 버튼 */
+.btn {
+    display: inline-block;
+    padding: 14px 32px;
+    border-radius: 30px;
+    background-color: var(--point);
+    color: #FFFFFF;
+    font-weight: 700;
+    transition: transform 0.2s;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn-light { background-color: #FFFFFF; color: #2B2A28; }
+
+/* ========== 헤더 ========== */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 64px;
+    padding: 0 24px;
+    background-color: var(--surface);
+    border-bottom: 1px solid var(--line);
+}
+.logo { display: flex; align-items: center; font-family: 'Do Hyeon', sans-serif; font-size: 1.5rem; }
+.logo img { width: 40px; margin-right: 8px; border-radius: 8px; }
+/* 모드별 로고: 라이트는 선화, 다크는 채움 */
+.logo .logo-dark { display: none; }
+body.dark-mode .logo .logo-light { display: none; }
+body.dark-mode .logo .logo-dark { display: block; }
+
+nav ul { display: flex; align-items: center; }
+nav li { margin-left: 32px; }
+nav a { font-weight: 500; transition: color 0.2s; }
+nav a:hover { color: var(--point); }
+nav .nav-cta { padding: 8px 20px; border-radius: 20px; background-color: var(--point); color: #FFFFFF; }
+nav .nav-cta:hover { color: #FFFFFF; }
+
+.header-btns button {
+    padding: 8px 14px;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    font-size: 0.9rem;
+    transition: background-color 0.2s;
+}
+.header-btns button:hover { background-color: var(--bg); }
+.theme-toggle { min-width: 112px; }
+.menu-toggle { display: none; margin-left: 8px; }
+
+/* ========== 푸터 ========== */
+footer { padding: 48px 0; background-color: var(--surface); border-top: 1px solid var(--line); }
+.footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; }
+.footer-logo { font-family: 'Do Hyeon', sans-serif; font-size: 1.5rem; margin-bottom: 8px; }
+address { font-style: normal; color: var(--text-sub); font-size: 0.9rem; }
+.sns { display: flex; }
+.sns li { margin-left: 20px; }
+.sns a:hover { color: var(--point); }
+.credit { width: 100%; margin-top: 24px; color: var(--text-sub); font-size: 0.8rem; }
+
+/* ========== 모달 (두 페이지 공통) ========== */
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+.modal.open { display: flex; }
+.modal-box {
+    position: relative;
+    width: 90%;
+    max-width: 480px;
+    padding: 40px 32px 32px;
+    background-color: var(--surface);
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+    animation: modal-in 0.25s ease-out;
+}
+.modal-close {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    font-size: 1.8rem;
+    line-height: 1;
+}
+@keyframes modal-in {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ========== 반응형: 태블릿 ========== */
+@media (max-width: 1023px) {
+    nav li { margin-left: 20px; }
+    section { padding: 80px 0; }
+    section h2 { font-size: 2.2rem; }
+}
+
+/* ========== 반응형: 모바일 ========== */
+@media (max-width: 767.98px) {
+    .menu-toggle { display: inline-block; }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 64px;
+        left: 0;
+        width: 100%;
+        padding: 8px 24px 24px;
+        background-color: var(--surface);
+        border-bottom: 1px solid var(--line);
+    }
+    nav.open { display: block; }
+    nav ul { display: block; }
+    nav li { margin-left: 0; }
+    nav a { display: block; padding: 14px 0; border-bottom: 1px solid var(--line); }
+    nav .nav-cta { margin-top: 16px; text-align: center; border-bottom: none; }
+
+    section { padding: 64px 0; }
+    section h2 { font-size: 1.9rem; }
+    .footer-inner { display: block; }
+    .sns { margin-top: 16px; }
+    .sns li { margin-left: 0; margin-right: 20px; }
+}

@@ -1,0 +1,198 @@
+/* ========== 1. Hero ========== */
+.hero {
+    min-height: 90vh;
+    padding: 160px 24px;
+    text-align: center;
+    color: #FFFFFF;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+}
+/* 다크모드: 밤의 작업실 이미지로 교체 */
+body.dark-mode .hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/hero-dark.jpg");
+}
+.hero-eyebrow { color: var(--brick); font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; }
+.hero h1 { font-size: 3.5rem; margin: 12px 0 20px; }
+.hero-desc { font-size: 1.15rem; margin-bottom: 36px; }
+
+/* ========== 2. About ========== */
+.about-inner { display: flex; align-items: center; }
+.about-img { position: relative; flex: 1; margin-right: 64px; }
+.about-img img { width: 100%; border-radius: 12px; }
+.about-text { flex: 1; }
+.about-text p { margin-bottom: 16px; color: var(--text-sub); }
+.about-text .eyebrow { margin-bottom: 0; color: var(--brass); }
+.about-text .about-strong { color: var(--text); font-weight: 700; }
+
+/* 로봇 가슴의 심장 박동 (사진을 바꾸면 top·left를 가슴 위치에 맞춰 조정) */
+.heartbeat {
+    position: absolute;
+    top: 45%;
+    left: 52%;
+    color: var(--point);
+    font-size: 2rem;
+    text-shadow: 0 0 12px var(--point);
+    animation: heartbeat 1.2s ease-in-out infinite;
+}
+@keyframes heartbeat {
+    0% { transform: translate(-50%, -50%) scale(1); }
+    15% { transform: translate(-50%, -50%) scale(1.3); }
+    30% { transform: translate(-50%, -50%) scale(1); }
+    45% { transform: translate(-50%, -50%) scale(1.2); }
+    100% { transform: translate(-50%, -50%) scale(1); }
+}
+
+/* ========== 3. New Arrivals ========== */
+.collection { background-color: var(--surface); }
+.product-swiper { padding: 16px 4px 56px; }
+.product-card {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background-color: var(--bg);
+    border-radius: 12px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.product-card:hover { transform: translateY(-4px); box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15); }
+.product-card img { width: 100%; border-radius: 12px 12px 0 0; }
+.product-name { display: block; padding: 16px 20px 4px; font-family: 'Do Hyeon', sans-serif; font-size: 1.3rem; }
+.product-price { display: block; padding: 0 20px 20px; color: var(--point); font-weight: 700; }
+/* 상세 정보는 카드에서 숨기고, 클릭하면 모달로 옮겨 보여 줌 */
+.product-desc, .product-size, .product-heart { display: none; }
+
+/* Swiper 색을 브랜드 컬러로 */
+.product-swiper {
+    --swiper-theme-color: var(--point);
+    --swiper-pagination-bullet-inactive-color: var(--text);
+}
+.swiper-button-prev, .swiper-button-next {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: var(--surface);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+.swiper-button-prev::after, .swiper-button-next::after { font-size: 1.1rem; font-weight: 700; }
+
+/* 상품 상세 모달 */
+.modal-name { font-size: 2rem; }
+.modal-price { color: var(--point); font-weight: 700; font-size: 1.2rem; margin-bottom: 16px; }
+.modal-desc { color: var(--text-sub); margin-bottom: 24px; }
+.spec {
+    padding: 16px 0;
+    margin-bottom: 24px;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+.spec strong { margin-right: 12px; color: var(--brass); }
+
+/* ========== 주문 배너 ========== */
+.order-banner { padding: 72px 24px; background-color: var(--primary); color: #FFFFFF; text-align: center; }
+.order-banner p { margin-bottom: 28px; }
+
+/* ========== 4. Process · 노란 벽돌길 ========== */
+.steps { position: relative; display: flex; }
+/* 단계를 잇는 노란 벽돌길 */
+.steps::before {
+    content: "";
+    position: absolute;
+    top: 38px;
+    left: 12%;
+    right: 12%;
+    height: 12px;
+    background-color: var(--brick);
+    border-top: 3px dashed var(--brass);
+    border-bottom: 3px dashed var(--brass);
+}
+.step {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 25%;
+    padding: 0 12px;
+    text-align: center;
+}
+.step-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 88px;
+    height: 88px;
+    margin-bottom: 16px;
+    border: 4px solid var(--brick);
+    border-radius: 50%;
+    background-color: var(--surface);
+    color: var(--primary);
+    font-size: 1.8rem;
+}
+.step-icon-heart { color: var(--point); }
+.step-num { color: var(--brass); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.1em; }
+.step h3 { font-size: 1.5rem; margin: 4px 0 8px; }
+.step-text p { color: var(--text-sub); font-size: 0.95rem; }
+.step-text .step-num { color: var(--brass); }
+
+/* ========== 5. FAQ · 아코디언 ========== */
+.faq { background-color: var(--surface); }
+.faq-inner { max-width: 800px; }
+.accordion-item { border-bottom: 1px solid var(--line); }
+.accordion-btn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 20px 0;
+    text-align: left;
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+.accordion-btn i { color: var(--brass); transition: transform 0.3s; }
+.accordion-panel { display: none; padding-bottom: 20px; color: var(--text-sub); }
+/* .open이 붙은 항목만 답변 보이기, 화살표 뒤집기 */
+.accordion-item.open .accordion-panel { display: block; }
+.accordion-item.open .accordion-btn i { transform: rotate(180deg); }
+
+/* ========== 반응형: 태블릿 ========== */
+@media (max-width: 1023px) {
+    .hero h1 { font-size: 2.8rem; }
+    .about-img { margin-right: 40px; }
+}
+
+/* ========== 반응형: 모바일 ========== */
+@media (max-width: 767.98px) {
+    .hero { padding: 120px 24px; }
+    .hero h1 { font-size: 1.8rem; }
+    .hero-desc { font-size: 1rem; }
+
+    /* About: 2단 → 1단 */
+    .about-inner { flex-direction: column; }
+    .about-img { margin-right: 0; margin-bottom: 32px; }
+
+    /* 화살표는 숨기고 스와이프로 */
+    .swiper-button-prev, .swiper-button-next { display: none; }
+
+    /* Process: 가로 → 세로, 벽돌길도 세로로 */
+    .steps { flex-direction: column; }
+    .steps::before {
+        top: 0;
+        bottom: 0;
+        left: 38px;
+        right: auto;
+        width: 12px;
+        height: auto;
+        border-top: none;
+        border-bottom: none;
+        border-left: 3px dashed var(--brass);
+        border-right: 3px dashed var(--brass);
+    }
+    .step {
+        flex-direction: row;
+        align-items: flex-start;
+        width: 100%;
+        padding: 0;
+        margin-bottom: 32px;
+        text-align: left;
+    }
+    .step-icon { flex-shrink: 0; margin-bottom: 0; margin-right: 20px; }
+}
